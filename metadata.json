@@ -1,0 +1,6 @@
+{
+  "name": "Pelajaria",
+  "description": "Ruang belajar sederhana dan menyenangkan untuk Guru, Murid, dan Orang Tua.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

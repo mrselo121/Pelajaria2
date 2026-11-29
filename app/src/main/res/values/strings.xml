@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Pelajaria</string>
+    <string name="tagline">Ruang Belajar Sederhana &amp; Menyenangkan</string>
+    <string name="btn_back">Kembali</string>
+    <string name="btn_close">Tutup</string>
+    <string name="btn_copy">Salin</string>
+    <string name="role_switch">Ganti Peran</string>
+</resources>
