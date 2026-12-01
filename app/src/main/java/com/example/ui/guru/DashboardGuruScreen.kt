@@ -70,6 +70,9 @@ import com.example.ui.components.MapelBadge
 import com.example.ui.components.MapelThemeHelper
 import com.example.ui.components.PelajariaCard
 import com.example.ui.components.StatusPillBadge
+import com.example.ui.theme.AccentAmber
+import com.example.ui.theme.AccentAmberSoft
+import com.example.ui.theme.CardBorder
 import com.example.ui.theme.CardWhite
 import com.example.ui.theme.EmeraldGreen
 import com.example.ui.theme.EmeraldGreenSoft
